@@ -5,7 +5,13 @@ httpx
 python-dotenv
 spacy
 faster-whisper
-av==18.1.0
+av==18.1.1
 python-docx
 pypdf
 pytest
+sqlalchemy
+psycopg[binary]
+pgvector
+bcrypt
+pyjwt
+email-validator
